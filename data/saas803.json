@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-01T07:54:11.948955+00:00",
-  "count": 84,
+  "fetchedAt": "2026-12-10T01:54:31.189089+00:00",
+  "count": 101,
   "issues": [
     {
       "번호": 1,
       "일감번호": 275575,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA][미구현] [에이전트][장치 설정] 마이크·스피커 볼륨 조절이 구현되어 있지 않음 — 기획의 볼륨 슬라이드바 자리에 마이크는 입력 레벨 표시만 있고 스피커는 슬라이더 자체가 없음(Default 50% 정책 미적용)",
       "우선순위": "보통(Normal)",
       "담당자": "이경준",
@@ -267,7 +267,7 @@
       "번호": 21,
       "일감번호": 287590,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [호스트][다국어] '지원하지 않는 기능' 토스트에 지원 유형명이 한국어로 고정 삽입 — 영어 표시에서 \"This feature is not supported on 모바일 지원 (Android).\"",
       "우선순위": "보통(Normal)",
       "담당자": "오세진",
@@ -449,7 +449,7 @@
       "번호": 35,
       "일감번호": 289020,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [뷰어·호스트][연결][그룹 옵션] 'P2P 사용 여부' 사용안함으로 설정해도 P2P 로 직접 연결 — Gateway 경유 미적용",
       "우선순위": "보통(Normal)",
       "담당자": "김성식",
@@ -514,7 +514,7 @@
       "번호": 40,
       "일감번호": 289562,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [웹뷰어][세션 공유] 공유 참여자(관전)가 PIP·채팅으로 고객 PC 파일 가져오기·보내기·화면 일시정지 가능 — 상단 툴바는 비활성, 방장 종료 후 단독 상태에서도 동작",
       "우선순위": "높음(High)",
       "담당자": "송건호",
@@ -826,7 +826,7 @@
       "번호": 64,
       "일감번호": 292680,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [웹뷰어][접속 전 대기] '카메라 기능 사용'=사용안함인데 대기 화면에 \"Camera and Microphone Permission Guide\" 노출 — 카메라 권한만 거부된 상태에서도 안내 팝업 표시",
       "우선순위": "보통(Normal)",
       "담당자": "이경준",
@@ -839,7 +839,7 @@
       "번호": 65,
       "일감번호": 292683,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [뷰어][권한 안내][다국어] 카메라·마이크 권한 안내 팝업 상단 설명 문구가 English 등에서 읽을 수 없는 크기로 축소 — 한국어·일본어만 정상",
       "우선순위": "보통(Normal)",
       "담당자": "변우영",
@@ -852,7 +852,7 @@
       "번호": 66,
       "일감번호": 292686,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [뷰어][로그인][비밀번호 재설정] [비밀번호 변경] 버튼 이름이 English·日本語 등에서 말줄임 — 버튼 폭 고정(한국어 정상)",
       "우선순위": "보통(Normal)",
       "담당자": "윤효주",
@@ -878,7 +878,7 @@
       "번호": 68,
       "일감번호": 292776,
       "분류": "결함(Serverity)",
-      "상태": "진행(Doing)",
+      "상태": "해결(Complete)",
       "제목": "[SaaS_8.0.3_QA] [호스트][Win][분리 모드] 관리자 계정 호스트 상담 중 Windows 로그아웃 후 재로그인 시 간헐적으로 상담 복구 실패 — 로그아웃 이벤트 미수신 또는 재시작 앱의 관리자 판정 실패(단일 모드 기동)",
       "우선순위": "보통(Normal)",
       "담당자": "오세진",
@@ -917,7 +917,7 @@
       "번호": 71,
       "일감번호": 292835,
       "분류": "결함(Serverity)",
-      "상태": "해결(Complete)",
+      "상태": "완료성공(End/Success)",
       "제목": "[SaaS_8.0.3_QA] [호스트][Mac][워터마크][다국어] 영문 호스트 상담 중 화면 우하단 \"Remote Support in Progress\" 문구가 매우 작게 표시되어 식별 곤란 — 긴 언어 문구일수록 축소(RC7 대비)",
       "우선순위": "보통(Normal)",
       "담당자": "오세진",
@@ -1073,7 +1073,7 @@
       "번호": 83,
       "일감번호": 295009,
       "분류": "결함(Serverity)",
-      "상태": "신규(New)",
+      "상태": "해결(Complete)",
       "제목": "[SaaS_8.0.3_QA][웹호스트][영상지원] 하단 툴바의 상담시간이 줄바꿈되어 노출",
       "우선순위": "보통(Normal)",
       "담당자": "오세진",
@@ -1086,7 +1086,7 @@
       "번호": 84,
       "일감번호": 295121,
       "분류": "결함(Serverity)",
-      "상태": "신규(New)",
+      "상태": "해결(Complete)",
       "제목": "[SaaS_8.0.3_QA][뷰어][상담이력] 상담 이력 상세 '공유 상세 사항'  파일 전송 문구 미노출",
       "우선순위": "보통(Normal)",
       "담당자": "송건호",
@@ -1094,21 +1094,242 @@
       "작성자": "류보배(QA_Bobae)",
       "created_on": "2026-12-01 14:08:57",
       "link": "https://projects.rsupport.com/issues/295121"
+    },
+    {
+      "번호": 85,
+      "일감번호": 295281,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][기획][뷰어][장치설정] 마이크 영역 관련 기획 질의",
+      "우선순위": "보통(Normal)",
+      "담당자": "변우영",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-02 09:50:56",
+      "link": "https://projects.rsupport.com/issues/295281"
+    },
+    {
+      "번호": 86,
+      "일감번호": 295360,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][세션공유] 공유받은 상담원 화면의 Host 카메라,마이크 노출 관련 기획 질의",
+      "우선순위": "보통(Normal)",
+      "담당자": "변우영",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-02 14:10:49",
+      "link": "https://projects.rsupport.com/issues/295360"
+    },
+    {
+      "번호": 87,
+      "일감번호": 295371,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][세션공유] 상담원 정보 영역에 다른 상담원의 음성 상태 표시 미노출",
+      "우선순위": "보통(Normal)",
+      "담당자": "송건호",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-02 14:31:48",
+      "link": "https://projects.rsupport.com/issues/295371"
+    },
+    {
+      "번호": 88,
+      "일감번호": 295604,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][디자인][호스트] 파일전송 기능 사용안함의 경우 위젯 버튼 확인 요청",
+      "우선순위": "낮음(Low)",
+      "담당자": "윤효주",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-03 11:19:43",
+      "link": "https://projects.rsupport.com/issues/295604"
+    },
+    {
+      "번호": 89,
+      "일감번호": 295704,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][기획][호스트][모바일] 영상지원 상담인 경우, 채팅 미리보기 말줄임표 관련 질의",
+      "우선순위": "낮음(Low)",
+      "담당자": "윤효주",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-03 13:24:29",
+      "link": "https://projects.rsupport.com/issues/295704"
+    },
+    {
+      "번호": 90,
+      "일감번호": 295912,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][응용호스트][MAC] 고객 권한 설정시 재시작 할 경우, 접속번호 입력 화면 노출",
+      "우선순위": "보통(Normal)",
+      "담당자": "오세진",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-04 10:52:06",
+      "link": "https://projects.rsupport.com/issues/295912"
+    },
+    {
+      "번호": 91,
+      "일감번호": 295924,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][사용성][호스트][MAC][권한설정] 권한 설정 재시작 관련 질의",
+      "우선순위": "보통(Normal)",
+      "담당자": "김미령",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-04 11:19:23",
+      "link": "https://projects.rsupport.com/issues/295924"
+    },
+    {
+      "번호": 92,
+      "일감번호": 296038,
+      "분류": "결함(Serverity)",
+      "상태": "진행(Doing)",
+      "제목": "[SaaS_8.0.3_QA][기획][뷰어] 모바일 호스트 백그라운드 상태일 때 상담원 상태 확인 요청",
+      "우선순위": "보통(Normal)",
+      "담당자": "오세진",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-04 16:41:57",
+      "link": "https://projects.rsupport.com/issues/296038"
+    },
+    {
+      "번호": 93,
+      "일감번호": 296154,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][로그인] IP·MAC 접근 차단(P7) 팝업 문구 확인 요청",
+      "우선순위": "낮음(Low)",
+      "담당자": "김미령",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-07 09:50:00",
+      "link": "https://projects.rsupport.com/issues/296154"
+    },
+    {
+      "번호": 94,
+      "일감번호": 296175,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][웹뷰어][로그인] IP 접근허용 사용에 설정한 IP에서 로그인할 경우, 로그인 되지않는 현상",
+      "우선순위": "보통(Normal)",
+      "담당자": "송건호",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-07 11:01:00",
+      "link": "https://projects.rsupport.com/issues/296175"
+    },
+    {
+      "번호": 95,
+      "일감번호": 296251,
+      "분류": "결함(Serverity)",
+      "상태": "신규(New)",
+      "제목": "[SaaS_8.0.3_QA][뷰어] Mac호스트 > 멀티모니터 사용시 보조화면 미노출 되는 현상",
+      "우선순위": "보통(Normal)",
+      "담당자": "송건호",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-07 17:03:52",
+      "link": "https://projects.rsupport.com/issues/296251"
+    },
+    {
+      "번호": 96,
+      "일감번호": 296435,
+      "분류": "결함(Serverity)",
+      "상태": "완료성공(End/Success)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][장치 설정] 웹뷰어/응용뷰어 마이크 음량 제어 차이 관련 기획 질의",
+      "우선순위": "보통(Normal)",
+      "담당자": "김미령",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-08 11:34:50",
+      "link": "https://projects.rsupport.com/issues/296435"
+    },
+    {
+      "번호": 97,
+      "일감번호": 296509,
+      "분류": "결함(Serverity)",
+      "상태": "진행(Doing)",
+      "제목": "[SaaS_8.0.3_QA][웹뷰어] Mac호스트 > [공유중단]시 화면조절의 원격 모니터 선택 영역 노출 기획 확인",
+      "우선순위": "보통(Normal)",
+      "담당자": "김미령",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-08 16:19:31",
+      "link": "https://projects.rsupport.com/issues/296509"
+    },
+    {
+      "번호": 98,
+      "일감번호": 296734,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][스크린샷 미리보기] 멀티모니터인 경우, 영역 위아래 여백 노출되는 현상",
+      "우선순위": "낮음(Low)",
+      "담당자": "송건호",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-09 16:13:31",
+      "link": "https://projects.rsupport.com/issues/296734"
+    },
+    {
+      "번호": 99,
+      "일감번호": 296739,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][뷰어][화면조절] 멀티모니터인 경우 원격모니터 선택 영역 > 선택하지 않은 모니터 화면이 검은 화면으로 노출",
+      "우선순위": "보통(Normal)",
+      "담당자": "송건호",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-09 16:21:49",
+      "link": "https://projects.rsupport.com/issues/296739"
+    },
+    {
+      "번호": 100,
+      "일감번호": 296746,
+      "분류": "결함(Serverity)",
+      "상태": "해결(Complete)",
+      "제목": "[SaaS_8.0.3_QA][호스트][iOS][영상지원]PIP 화면 > 상담원이 설정한 프로필 미노출",
+      "우선순위": "보통(Normal)",
+      "담당자": "오세진",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-09 16:33:11",
+      "link": "https://projects.rsupport.com/issues/296746"
+    },
+    {
+      "번호": 101,
+      "일감번호": 296752,
+      "분류": "결함(Serverity)",
+      "상태": "완료성공(End/Success)",
+      "제목": "[SaaS_8.0.3_QA][호스트][모바일앱] 백그라운드 진입 > PIP선택시 동작이 다르게 노출",
+      "우선순위": "보통(Normal)",
+      "담당자": "류보배(QA_Bobae)",
+      "상위일감": null,
+      "작성자": "류보배(QA_Bobae)",
+      "created_on": "2026-12-09 16:40:18",
+      "link": "https://projects.rsupport.com/issues/296752"
     }
   ],
   "summary": {
     "completion": {
-      "notDone": 14,
-      "done": 70,
-      "total": 84
+      "notDone": 19,
+      "done": 82,
+      "total": 101
     },
     "assignees": [
       {
         "name": "김미령",
-        "total": 24,
-        "done": 20,
+        "total": 28,
+        "done": 22,
         "complete": false,
-        "rate": 83
+        "rate": 78
       },
       {
         "name": "김성식",
@@ -1116,6 +1337,13 @@
         "done": 3,
         "complete": false,
         "rate": 60
+      },
+      {
+        "name": "류보배(QA_Bobae)",
+        "total": 1,
+        "done": 1,
+        "complete": true,
+        "rate": 100
       },
       {
         "name": "박승진",
@@ -1126,31 +1354,31 @@
       },
       {
         "name": "변우영",
-        "total": 4,
+        "total": 6,
         "done": 2,
         "complete": false,
-        "rate": 50
+        "rate": 33
       },
       {
         "name": "송건호",
-        "total": 24,
-        "done": 23,
+        "total": 29,
+        "done": 28,
         "complete": false,
-        "rate": 95
+        "rate": 96
       },
       {
         "name": "오세진",
-        "total": 14,
-        "done": 11,
+        "total": 17,
+        "done": 15,
         "complete": false,
-        "rate": 78
+        "rate": 88
       },
       {
         "name": "윤효주",
-        "total": 7,
+        "total": 9,
         "done": 6,
         "complete": false,
-        "rate": 85
+        "rate": 66
       },
       {
         "name": "이경준",
@@ -1171,16 +1399,16 @@
       {
         "name": "김신혜",
         "total": 63,
-        "done": 53,
+        "done": 54,
         "complete": false,
-        "rate": 84
+        "rate": 85
       },
       {
         "name": "류보배(QA_Bobae)",
-        "total": 20,
-        "done": 16,
+        "total": 37,
+        "done": 27,
         "complete": false,
-        "rate": 80
+        "rate": 72
       },
       {
         "name": "송건호",
@@ -1205,19 +1433,19 @@
       },
       {
         "label": "결함(Serverity)",
-        "progress": 9,
-        "done": 50,
-        "total": 59
+        "progress": 14,
+        "done": 62,
+        "total": 76
       }
     ],
     "statuses": [
       {
         "label": "신규",
-        "count": 7
+        "count": 11
       },
       {
         "label": "진행",
-        "count": 5
+        "count": 6
       },
       {
         "label": "보류",
@@ -1225,7 +1453,7 @@
       },
       {
         "label": "해결",
-        "count": 47
+        "count": 49
       },
       {
         "label": "피드백",
@@ -1233,7 +1461,7 @@
       },
       {
         "label": "완료성공",
-        "count": 23
+        "count": 33
       },
       {
         "label": "중단",
@@ -1247,11 +1475,11 @@
     "priorities": [
       {
         "label": "낮음",
-        "count": 2
+        "count": 6
       },
       {
         "label": "보통",
-        "count": 78
+        "count": 91
       },
       {
         "label": "높음",
@@ -1494,50 +1722,98 @@
       {
         "date": "2026-11-19",
         "newCount": 5,
-        "doneCount": 3,
+        "doneCount": 4,
         "cumIssue": 68,
-        "cumDone": 57,
-        "rate": 84
+        "cumDone": 58,
+        "rate": 85
       },
       {
         "date": "2026-11-20",
         "newCount": 7,
         "doneCount": 7,
         "cumIssue": 75,
-        "cumDone": 64,
-        "rate": 85
+        "cumDone": 65,
+        "rate": 87
       },
       {
         "date": "2026-11-24",
         "newCount": 2,
         "doneCount": 1,
         "cumIssue": 77,
-        "cumDone": 65,
-        "rate": 84
+        "cumDone": 66,
+        "rate": 86
       },
       {
         "date": "2026-11-25",
         "newCount": 3,
         "doneCount": 3,
         "cumIssue": 80,
-        "cumDone": 68,
-        "rate": 85
+        "cumDone": 69,
+        "rate": 86
       },
       {
         "date": "2026-11-30",
         "newCount": 2,
         "doneCount": 2,
         "cumIssue": 82,
-        "cumDone": 70,
-        "rate": 85
+        "cumDone": 71,
+        "rate": 87
       },
       {
         "date": "2026-12-01",
         "newCount": 2,
-        "doneCount": 0,
+        "doneCount": 2,
         "cumIssue": 84,
-        "cumDone": 70,
+        "cumDone": 73,
+        "rate": 87
+      },
+      {
+        "date": "2026-12-02",
+        "newCount": 3,
+        "doneCount": 1,
+        "cumIssue": 87,
+        "cumDone": 74,
+        "rate": 85
+      },
+      {
+        "date": "2026-12-03",
+        "newCount": 2,
+        "doneCount": 0,
+        "cumIssue": 89,
+        "cumDone": 74,
         "rate": 83
+      },
+      {
+        "date": "2026-12-04",
+        "newCount": 3,
+        "doneCount": 2,
+        "cumIssue": 92,
+        "cumDone": 76,
+        "rate": 83
+      },
+      {
+        "date": "2026-12-07",
+        "newCount": 3,
+        "doneCount": 1,
+        "cumIssue": 95,
+        "cumDone": 77,
+        "rate": 81
+      },
+      {
+        "date": "2026-12-08",
+        "newCount": 2,
+        "doneCount": 1,
+        "cumIssue": 97,
+        "cumDone": 78,
+        "rate": 80
+      },
+      {
+        "date": "2026-12-09",
+        "newCount": 4,
+        "doneCount": 4,
+        "cumIssue": 101,
+        "cumDone": 82,
+        "rate": 81
       }
     ]
   },
